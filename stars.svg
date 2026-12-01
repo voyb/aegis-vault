@@ -1,6 +1,6 @@
-<!-- drawn 2026-11-30 -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="64 GitHub stars">
-<title>64 GitHub stars. Thank you for using my vault.</title>
+<!-- drawn 2026-12-01 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" role="img" aria-label="63 GitHub stars">
+<title>63 GitHub stars. Thank you for using my vault.</title>
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15131a"/><stop offset="1" stop-color="#08070a"/></linearGradient>
 <linearGradient id="num" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6b8"/><stop offset=".5" stop-color="#ffd60a"/><stop offset="1" stop-color="#b87b00"/></linearGradient>
@@ -140,10 +140,8 @@
 <polygon points="173.6,236.3 177.7,240.4 183.0,238.1 180.4,243.2 184.2,247.6 178.5,246.7 175.6,251.6 174.7,246.0 169.1,244.7 174.2,242.1" fill="#fff" fill-opacity=".38"/>
 <polygon points="453.1,227.4 454.5,242.6 469.0,247.2 455.0,253.2 455.1,268.4 445.0,257.0 430.6,261.7 438.4,248.7 429.4,236.4 444.2,239.8" fill="url(#g0)" stroke="#8a5a00" stroke-width=".7" stroke-linejoin="round"/>
 <polygon points="446.8,237.7 447.2,242.9 452.2,244.5 447.4,246.5 447.4,251.7 444.1,247.7 439.1,249.4 441.8,244.9 438.7,240.8 443.8,242.0" fill="#fff" fill-opacity=".38"/>
-<polygon points="146.0,227.6 153.8,242.2 170.3,240.7 158.9,252.6 165.4,267.8 150.5,260.6 138.1,271.5 140.3,255.1 126.1,246.7 142.4,243.7" fill="url(#g0)" stroke="#8a5a00" stroke-width=".7" stroke-linejoin="round"/>
-<polygon points="145.3,239.2 147.9,244.2 153.5,243.6 149.6,247.7 151.9,252.9 146.8,250.4 142.6,254.1 143.4,248.5 138.5,245.7 144.1,244.7" fill="#fff" fill-opacity=".38"/>
 </g>
-<text x="610" y="175" font-family="Georgia,'Times New Roman',serif" font-size="150" font-weight="700" fill="url(#num)">64</text>
+<text x="610" y="175" font-family="Georgia,'Times New Roman',serif" font-size="150" font-weight="700" fill="url(#num)">63</text>
 <text x="614" y="214" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif" font-size="17" letter-spacing="3" fill="#cdbf8f">PEOPLE STARRED AEGIS</text>
 <line x1="614" y1="238" x2="900" y2="238" stroke="#6b5420" stroke-opacity=".8"/>
 <text x="614" y="285" font-family="Georgia,'Times New Roman',serif" font-size="27" font-style="italic" fill="#f4efe0">Thank you for using my vault.</text>
